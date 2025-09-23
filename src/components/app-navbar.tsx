@@ -5,6 +5,8 @@ import { useRef, useState } from "react"
 import { Logo } from "./logo"
 import NavLinks from "./nav-links"
 import Link from "next/link"
+import { Button } from "./ui/button"
+import { BorderBeam } from "./ui/border-beam"
 
 interface NavbarProps {
   className?: string
@@ -90,6 +92,60 @@ export const AppNavBar = ({ className }: NavbarProps) => {
               </motion.div>
             </div>
           </div>
+          <motion.div
+            className="flex md:hidden  items-center"
+            initial={{ opacity: 0, x: 50 }}
+            animate={{
+              opacity: visible ? 1 : 0,
+              x: visible ? -30 : 0,
+              scale: visible ? 1 : 0.9,
+            }}
+            transition={{
+              opacity: {
+                duration: 0.3,
+                delay: visible ? 0.1 : 0,
+              },
+              x: {
+                type: "spring",
+                stiffness: 300,
+                damping: 30,
+                delay: visible ? 0.05 : 0,
+              },
+              scale: {
+                type: "spring",
+                stiffness: 400,
+                damping: 25,
+                delay: visible ? 0.1 : 0,
+              },
+            }}
+          >
+            <Button
+              variant="outline"
+              size={"sm"}
+              className="full bg-accent flex items-center justify-center relative border-none"
+            >
+              <BorderBeam colorFrom="#51a2ff" colorTo="#51a2ff" />
+              Join Now
+              <>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="icon icon-tabler icon-tabler-brand-telegram"
+                >
+
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4" />
+                </svg>
+              </>
+            </Button>
+          </motion.div>
+
 
           <motion.div
             className="flex gap-3 items-center"
