@@ -12,10 +12,10 @@ export function HeroSection() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
-        className="bg-red-400 relative text-center max-w-3xl mx-auto mb-10"
+        className="relative text-center max-w-3xl mx-auto mb-10"
       >
-        <div className="absolute">
-          <Image src="/telegram.png" alt="kdj" width={40} height={40} />
+        <div className="absolute -right-2 sm:right-0  -top-1 [100px] sm:top-2">
+          <Image src="/telegram.png" alt="kdj" width={75} height={40} />
         </div>
 
 
@@ -46,3 +46,4 @@ export function HeroSection() {
     </section>
   );
 }
+

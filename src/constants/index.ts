@@ -8,8 +8,9 @@ export const avatars: string[] = [
 
 
 
-export const SUB_HEADING = "Stop using generic DSA sheets. Get a personalized, AI-powered plan that fits your goals, skill level, and time."
 export const HEADING = "Master Coding with a Plan That Fits YOU"
+export const SUB_HEADING = "Stop using generic DSA sheets. Get a personalized, AI-powered plan that fits your goals, skill level, and time."
+
 export const navItems = [
   { name: "Home", link: "/" },
   { name: "About", link: "#about" },
