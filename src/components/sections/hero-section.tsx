@@ -1,9 +1,14 @@
 "use client";
+
+import { Iphone15Pro } from "../ui/iphone-15-pro";
+import { RainbowButton } from "../ui/rainbow-button";
 import { motion } from "motion/react";
-import { avatars, HEADING, SUB_HEADING } from "@/constants";
+import { avatars, LINK, HEADING, SUB_HEADING } from "@/constants";
+import Link from "next/link";
 import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
+import { OrbitingCirclesDemo } from "../orbiting-circles-demo";
 
 export function HeroSection() {
   return (
@@ -39,11 +44,29 @@ export function HeroSection() {
           {SUB_HEADING}
         </p>
       </motion.div>
-      <div className="h-[500px] w-[200px] bg-neutral-400 mx-auto" />
-      <div className="h-[500px] w-[200px] bg-neutral-400 mx-auto" />
-      <div className="h-[500px] w-[200px] bg-neutral-400 mx-auto" />
-      <div className="h-[500px] w-[200px] bg-neutral-400 mx-auto" />
-    </section>
+      <div className="w-full flex justify-center items-center z-100">
+        <Link href={LINK} target="_blank">
+          <RainbowButton className="z-1000"> join for free</RainbowButton>
+        </Link>
+      </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.2 }}
+        className="relative mx-auto max-w-[240px] overflow-visible sm:max-w-[350px] mt-10"
+      >
+        <div className="absolute  overflow-visible left-1/2 -translate-x-1/2 -top-24 t ] w-[120%] max-w-none px-4 py-2 ">
+          <OrbitingCirclesDemo />
+        </div>
+        <Iphone15Pro
+          className="relative z-10"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLDSsABnfVUEvEEYe1-KQUvauOW2bhbTtEfw&s"
+        />
+      </motion.div>
+    </section >
   );
 }
+
+
 

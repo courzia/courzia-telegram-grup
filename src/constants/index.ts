@@ -8,8 +8,8 @@ export const avatars: string[] = [
 
 
 
-export const HEADING = "Master Coding with a Plan That Fits YOU"
-export const SUB_HEADING = "Stop using generic DSA sheets. Get a personalized, AI-powered plan that fits your goals, skill level, and time."
+export const HEADING = "best resuouces demo heading abdef  "
+export const SUB_HEADING = " demo subheadin Stop using generic things . Get a personalized, plan that fits your goals, skill level, and time."
 
 export const navItems = [
   { name: "Home", link: "/" },
@@ -18,3 +18,9 @@ export const navItems = [
   { name: "Contact", link: "#contact" },
 ];
 
+
+export const socials = [
+  { name: "Telegram", href: "https://t.me/Courzia" },
+];
+
+export const LINK = "https://t.me/CourziaFreeBook"
