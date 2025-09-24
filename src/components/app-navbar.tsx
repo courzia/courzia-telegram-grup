@@ -8,6 +8,7 @@ import Link from "next/link"
 import { Button } from "./ui/button"
 import { BorderBeam } from "./ui/border-beam"
 import { LINK } from "@/constants"
+import Image from "next/image"
 
 interface NavbarProps {
   className?: string
@@ -56,7 +57,14 @@ export const AppNavBar = ({ className }: NavbarProps) => {
           {/* Left section: Logo and name */}
           <div className="flex items-center">
             <div className="flex gap-2 items-center">
-              <Logo className={cn(visible ? "mr-4" : "")} />
+              <Link href="/">
+                <Image
+                  src="/logo.png"
+                  alt="telegram_logo"
+                  height={42}
+                  width={42}
+                />
+              </Link>
               {visible && <div className="h-6 bg-accent w-[4px] rounded-full " />}
               <motion.div
                 className="overflow-hidden"
@@ -156,7 +164,7 @@ export const AppNavBar = ({ className }: NavbarProps) => {
             initial={{ opacity: 0, x: 50 }}
             animate={{
               opacity: visible ? 1 : 1,
-              x: visible ? -120 : 0,
+              x: visible ? -130 : 0,
               scale: visible ? 1 : 0.9,
             }}
             transition={{

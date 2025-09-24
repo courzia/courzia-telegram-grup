@@ -8,19 +8,17 @@ export const avatars: string[] = [
 
 
 
-export const HEADING = "best resuouces demo heading abdef  "
-export const SUB_HEADING = " demo subheadin Stop using generic things . Get a personalized, plan that fits your goals, skill level, and time."
+export const HEADING = "भारत की  best Tegram Community for Online Betting & Staking Profits"
+export const SUB_HEADING = ""
 
 export const navItems = [
-  { name: "Home", link: "/" },
-  { name: "About", link: "#about" },
   { name: "Services", link: "#services" },
   { name: "Contact", link: "#contact" },
 ];
 
 
 export const socials = [
-  { name: "Telegram", href: "https://t.me/Courzia" },
+  { name: "Telegram", href: "https://t.me/CourziaFreeBook" },
 ];
 
 export const LINK = "https://t.me/CourziaFreeBook"

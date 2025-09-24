@@ -13,6 +13,7 @@ import { ComicText } from "../ui/comic-text";
 import { RainbowButton } from "../ui/rainbow-button";
 import Link from "next/link";
 import { LINK } from "@/constants";
+import JoinNowButton from "../join-jow-button";
 
 export default function ServicesSection() {
   const services = [
@@ -67,7 +68,7 @@ export default function ServicesSection() {
   };
 
   return (
-    <section className="py-20 px-4 bg-white dark:bg-gray-900">
+    <section className="py-20 px-4 bg-white dark:bg-gray-900" id="services" >
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
@@ -122,13 +123,9 @@ export default function ServicesSection() {
           })}
         </div>
 
-        <div className="flex flex-col items-center justify-center gap-4">
+        <div className="flex flex-col items-center justify-center gap-4 pt-16">
           <ComicText className="text-xl sm:text-2xl lg:text-3xl">It's Free</ComicText>
-          <Link href={LINK} target="_blank">
-            <RainbowButton className="px-6 py-4 sm:px-8 sm:py-4 text-base sm:text-lg font-bold">
-              JOIN NOW
-            </RainbowButton>
-          </Link>
+          <JoinNowButton />
         </div>
       </div>
     </section>

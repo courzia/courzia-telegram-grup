@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { OrbitingCirclesDemo } from "../orbiting-circles-demo";
+import JoinNowButton from "../join-jow-button";
 
 export function HeroSection() {
   return (
@@ -37,18 +38,21 @@ export function HeroSection() {
             Joined by <span className="font-semibold">+1,200 others</span>
           </span>
         </Badge>
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-foreground to-foreground/70">
+        <h1 className="py-2 sm:py-4 px-1.5 text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-foreground to-foreground/70 z-100 ">
           {HEADING}
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
           {SUB_HEADING}
         </p>
       </motion.div>
-      <div className="w-full flex justify-center items-center z-100">
-        <Link href={LINK} target="_blank">
-          <RainbowButton className="z-1000"> join for free</RainbowButton>
-        </Link>
-      </div>
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5 }}
+        className="w-full flex justify-center items-center z-100">
+        <JoinNowButton />
+      </motion.div>
+      <div className="h-8" />
 
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -61,7 +65,7 @@ export function HeroSection() {
         </div>
         <Iphone15Pro
           className="relative z-10"
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLDSsABnfVUEvEEYe1-KQUvauOW2bhbTtEfw&s"
+          src="/courzia-tg.jpg"
         />
       </motion.div>
     </section >
