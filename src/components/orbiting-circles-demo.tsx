@@ -4,15 +4,15 @@ import Image from "next/image";
 export function OrbitingCirclesDemo() {
   return (
     <>
-      <div className="relative flex -mt-[155px]  h-[500px] w-full flex-col items-center justify-center sm:hidden" >
-        <OrbitingCircles className="" iconSize={50} radius={186} reverse speed={0.1}>
+      <div className="relative flex -mt-[170px]  h-[500px] w-full flex-col items-center justify-center sm:hidden" >
+        <OrbitingCircles className="" iconSize={50} radius={170} reverse speed={0.1}>
           <Image src='/one.png' alt="logo" height={80} width={80} />
           <Image src='/three.png' alt="logo" height={80} width={80} />
           <Image src='/four.png' alt="logo" height={80} width={80} />
           <Image src='/five.png' alt="logo" height={80} width={80} />
           <Image src='/six.png' alt="logo" height={80} width={80} />
         </OrbitingCircles>
-        <OrbitingCircles className="" iconSize={50} radius={186} speed={0.1}>
+        <OrbitingCircles className="" iconSize={50} radius={170} speed={0.1}>
           <Image src='/seven.png' alt="logo" height={80} width={80} />
           <Image src='/eight.png' alt="logo" height={80} width={80} />
           <Image src='/nine.png' alt="logo" height={80} width={80} />
